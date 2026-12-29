@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<logger version="D6PB020B">
+ <protocols>
+  <protocol id="SSM" baud="4800" databits="8" stopbits="1" parity="0" connect_timeout="2000" send_timeout="55">
+   <transports>
+    <transport id="iso9141" name="K-Line" desc="K-line">
+     <module id="ecu" address="0x10" desc="Engine control unit" tester="0xF0" fastpoll="true" />
+    </transport>
+   </transports>
+   <parameters>
+    <parameter id="P1" name="Engine Load" desc="Engine Load (scan tool value)" ecubyteindex="8" ecubit="7" target="1">
+     <address>0x000007</address>
+     <conversions>
+      <conversion units="%" expr="x*100/255" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P2" name="Coolant Temperature" desc="Coolant Temperature (scan tool value)" ecubyteindex="8" ecubit="6" target="1">
+     <address>0x000008</address>
+     <conversions>
+      <conversion units="C" expr="x-40" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P3" name="Fuel Correction Bank 1" desc="Fuel Correction Bank 1 (scan tool value)" ecubyteindex="8" ecubit="5" target="1">
+     <address>0x000009</address>
+     <conversions>
+      <conversion units="%" expr="(x-128)*100/128" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P4" name="Learned Fuel Bank 1" desc="Learned Fuel Bank 1 (scan tool value)" ecubyteindex="8" ecubit="4" target="1">
+     <address>0x00000A</address>
+     <conversions>
+      <conversion units="%" expr="(x-128)*100/128" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P5" name="Fuel Correction Bank 2" desc="Fuel Correction Bank 2 (scan tool value)" ecubyteindex="8" ecubit="3" target="1">
+     <address>0x00000B</address>
+     <conversions>
+      <conversion units="%" expr="(x-128)*100/128" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P6" name="Learned Fuel Bank 2" desc="Learned Fuel Bank 2 (scan tool value)" ecubyteindex="8" ecubit="2" target="1">
+     <address>0x00000C</address>
+     <conversions>
+      <conversion units="%" expr="(x-128)*100/128" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P7" name="Manifold Pressure" desc="Manifold Pressure (scan tool value)" ecubyteindex="8" ecubit="1" target="1">
+     <address>0x00000D</address>
+     <conversions>
+      <conversion units="kPa" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P8" name="Engine Speed" desc="Engine Speed (scan tool value)" ecubyteindex="8" ecubit="0" target="1">
+     <address length="2">0x00000E</address>
+     <conversions>
+      <conversion units="rpm" expr="x/4" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P9" name="Vehicle Speed" desc="Vehicle Speed (scan tool value)" ecubyteindex="9" ecubit="7" target="1">
+     <address>0x000010</address>
+     <conversions>
+      <conversion units="km/h" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P10" name="Ignition Timing" desc="Ignition Timing (scan tool value)" ecubyteindex="9" ecubit="6" target="1">
+     <address>0x000011</address>
+     <conversions>
+      <conversion units="deg" expr="(x-128)/2" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P11" name="Intake Air Temperature" desc="Intake Air Temperature (scan tool value)" ecubyteindex="9" ecubit="5" target="1">
+     <address>0x000012</address>
+     <conversions>
+      <conversion units="C" expr="x-40" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P13" name="Throttle" desc="Throttle (scan tool value)" ecubyteindex="9" ecubit="3" target="1">
+     <address>0x000015</address>
+     <conversions>
+      <conversion units="%" expr="x*100/255" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P15" name="Rear O2 Sensor" desc="Rear O2 Sensor (scan tool value)" ecubyteindex="9" ecubit="1" target="1">
+     <address length="2">0x000018</address>
+     <conversions>
+      <conversion units="V" expr="x/200" format="0.000" />
+     </conversions>
+    </parameter>
+    <parameter id="P17" name="Battery Voltage" desc="Battery Voltage (scan tool value)" ecubyteindex="10" ecubit="7" target="1">
+     <address>0x00001C</address>
+     <conversions>
+      <conversion units="V" expr="x*8/100" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P19" name="Throttle Sensor Voltage" desc="Throttle Sensor Voltage (scan tool value)" ecubyteindex="10" ecubit="5" target="1">
+     <address>0x00001E</address>
+     <conversions>
+      <conversion units="V" expr="x/50" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P21" name="Injector Pulse Bank 1" desc="Injector Pulse Bank 1 (scan tool value)" ecubyteindex="10" ecubit="3" target="1">
+     <address>0x000020</address>
+     <conversions>
+      <conversion units="ms" expr="x*256/1000" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P22" name="Injector Pulse Bank 2" desc="Injector Pulse Bank 2 (scan tool value)" ecubyteindex="10" ecubit="2" target="1">
+     <address>0x000021</address>
+     <conversions>
+      <conversion units="ms" expr="x*256/1000" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P23" name="Knock Correction" desc="Knock Correction (scan tool value)" ecubyteindex="10" ecubit="1" target="1">
+     <address>0x000022</address>
+     <conversions>
+      <conversion units="deg" expr="(x-128)/2" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P24" name="Outside Air Pressure" desc="Outside Air Pressure (scan tool value)" ecubyteindex="10" ecubit="0" target="1">
+     <address>0x000023</address>
+     <conversions>
+      <conversion units="kPa" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P25" name="Manifold Pressure Relative" desc="Manifold Pressure Relative (scan tool value)" ecubyteindex="11" ecubit="7" target="1">
+     <address>0x000024</address>
+     <conversions>
+      <conversion units="kPa" expr="x-128" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P27" name="Fuel Tank Pressure" desc="Fuel Tank Pressure (scan tool value)" ecubyteindex="11" ecubit="5" target="1">
+     <address>0x000026</address>
+     <conversions>
+      <conversion units="kPa" expr="(x-128)/40" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P31" name="Fuel Temperature" desc="Fuel Temperature (scan tool value)" ecubyteindex="11" ecubit="1" target="1">
+     <address>0x00002A</address>
+     <conversions>
+      <conversion units="C" expr="x-40" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P35" name="Fuel Level Sensor Voltage" desc="Fuel Level Sensor Voltage (scan tool value)" ecubyteindex="12" ecubit="5" target="1">
+     <address>0x00002E</address>
+     <conversions>
+      <conversion units="V" expr="x/50" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P38" name="Purge Valve Duty" desc="Purge Valve Duty (scan tool value)" ecubyteindex="12" ecubit="1" target="1">
+     <address>0x000032</address>
+     <conversions>
+      <conversion units="%" expr="x*100/255" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P41" name="Idle Valve Duty" desc="Idle Valve Duty (scan tool value)" ecubyteindex="13" ecubit="6" target="1">
+     <address>0x000035</address>
+     <conversions>
+      <conversion units="%" expr="x/2" format="0.0" />
+     </conversions>
+    </parameter>
+    <parameter id="P45" name="EGR Valve Steps" desc="EGR Valve Steps (scan tool value)" ecubyteindex="13" ecubit="2" target="1">
+     <address>0x000039</address>
+     <conversions>
+      <conversion units="steps" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P46" name="Alternator Duty" desc="Alternator Duty (scan tool value)" ecubyteindex="13" ecubit="1" target="1">
+     <address>0x00003A</address>
+     <conversions>
+      <conversion units="%" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P54" name="Front A/F Sensor Current Bank 1" desc="Front A/F Sensor Current Bank 1 (scan tool value)" ecubyteindex="14" ecubit="1" target="1">
+     <address>0x000042</address>
+     <conversions>
+      <conversion units="mA" expr="(x-128)/8" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P55" name="Front A/F Sensor Current Bank 2" desc="Front A/F Sensor Current Bank 2 (scan tool value)" ecubyteindex="14" ecubit="0" target="1">
+     <address>0x000043</address>
+     <conversions>
+      <conversion units="mA" expr="(x-128)/8" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P56" name="Front A/F Sensor Resistance Bank 1" desc="Front A/F Sensor Resistance Bank 1 (scan tool value)" ecubyteindex="15" ecubit="7" target="1">
+     <address>0x000044</address>
+     <conversions>
+      <conversion units="ohm" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P57" name="Front A/F Sensor Resistance Bank 2" desc="Front A/F Sensor Resistance Bank 2 (scan tool value)" ecubyteindex="15" ecubit="6" target="1">
+     <address>0x000045</address>
+     <conversions>
+      <conversion units="ohm" expr="x" format="0" />
+     </conversions>
+    </parameter>
+    <parameter id="P58" name="Lambda Bank 1" desc="Lambda Bank 1 (scan tool value)" ecubyteindex="15" ecubit="5" target="1">
+     <address>0x000046</address>
+     <conversions>
+      <conversion units="lambda" expr="x/128" format="0.00" />
+     </conversions>
+    </parameter>
+    <parameter id="P59" name="Lambda Bank 2" desc="Lambda Bank 2 (scan tool value)" ecubyteindex="15" ecubit="4" target="1">
+     <address>0x000047</address>
+     <conversions>
+      <conversion units="lambda" expr="x/128" format="0.00" />
+     </conversions>
+    </parameter>
+   </parameters>
+   <ecuparams>
+    <ecuparam id="E900" name="Engine Speed, Fine*" desc="Engine Speed, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x0200E2</address>
+     </ecu>
+     <conversions>
+      <conversion units="rpm" expr="x*0.1953125" format="0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E901" name="Load (Manifold Pressure), Fine*" desc="Load (Manifold Pressure), Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x020EF5</address>
+     </ecu>
+     <conversions>
+      <conversion units="kPa" expr="(x-7864)*167/65536" format="0.0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E902" name="Coolant Temperature, Fine*" desc="Coolant Temperature, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x0200D8</address>
+     </ecu>
+     <conversions>
+      <conversion units="C" expr="x/409.6-40" format="0.0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E903" name="Intake Air Temperature, Fine*" desc="Intake Air Temperature, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x0219DE</address>
+     </ecu>
+     <conversions>
+      <conversion units="C" expr="x/409.6-40" format="0.0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E904" name="Estimated Airflow*" desc="Estimated Airflow (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x02091E</address>
+     </ecu>
+     <conversions>
+      <conversion units="g/s" expr="x/80" format="0.0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E907" name="Lambda Bank 1, Fine*" desc="Lambda Bank 1, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x0209D4</address>
+     </ecu>
+     <conversions>
+      <conversion units="lambda" expr="x/8192" format="0.000" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E908" name="Lambda Bank 2, Fine*" desc="Lambda Bank 2, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x020A3C</address>
+     </ecu>
+     <conversions>
+      <conversion units="lambda" expr="x/8192" format="0.000" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E909" name="Open Loop Enrichment*" desc="Open Loop Enrichment (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x020ACE</address>
+     </ecu>
+     <conversions>
+      <conversion units="%" expr="x*100/32768" format="0.0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E910" name="Idle Speed Target*" desc="Idle Speed Target (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x020D7F</address>
+     </ecu>
+     <conversions>
+      <conversion units="rpm" expr="x*0.1953125" format="0" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E911" name="Ignition Timing, Fine*" desc="Ignition Timing, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address>0x020CB7</address>
+     </ecu>
+     <conversions>
+      <conversion units="deg" expr="x*90/256-20" format="0.00" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E912" name="Knock Correction, Fine*" desc="Knock Correction, Fine (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address>0x020CB2</address>
+     </ecu>
+     <conversions>
+      <conversion units="deg" expr="(x-128)*90/256" format="0.00" />
+     </conversions>
+    </ecuparam>
+    <ecuparam id="E913" name="Idle Valve Learning Term*" desc="Idle Valve Learning Term (read from the memory of the ECU)" target="1">
+     <ecu id="371A253005">
+      <address length="2">0x020D21</address>
+     </ecu>
+     <conversions>
+      <conversion units="%" expr="x*100/4096-50" format="0.0" />
+     </conversions>
+    </ecuparam>
+   </ecuparams>
+  </protocol>
+ </protocols>
+</logger>

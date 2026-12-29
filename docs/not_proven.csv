@@ -1,0 +1,404 @@
+rom,address,name,group,open
+D6JM000B,0x283B3,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JM000B,0x283C5,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JM000B,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6JM000B,0x29DF8,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6JM000B,0x2BFDD,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6JM000B,0x2AE02,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE01,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE14,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE12,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE09,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE07,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE03,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x2AE05,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JM000B,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6JM000B,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6JM000B,0x2ADFC,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JM000B,0x2ADFE,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JM000B,0x2ADFF,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JM000B,0x2838C,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6JR000B,0x283B9,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JR000B,0x283CB,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JR000B,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6JR000B,0x2B122,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6JR000B,0x29E58,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6JR000B,0x2C05D,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6JR000B,0x2AE82,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE81,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE94,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE92,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE89,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE87,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE83,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE85,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JR000B,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6JR000B,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6JR000B,0x2AE7C,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE7E,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JR000B,0x2AE7F,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JR000B,0x28392,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6HE100B,0x2C9A1,(P1230) FUEL PUMP CONTROL UNIT MALFUNCTION,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HE100B,0x283BB,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HE100B,0x283CD,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HE100B,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6HE100B,0x28E32,Rear O2 Slow Learning Minimum Airflow (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6HE100B,0x28E34,Rear O2 Slow Learning Minimum ECT (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6HE100B,0x2B13A,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6HE100B,0x29C27,Base Timing Axis Filtered RPM: Longest Time,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6HE100B,0x29C29,Base Timing Axis RPM Limit,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6HE100B,0x29CFB,After-Start Timing Retard Maximum Time (not used),Ignition Timing - Compensation,not used in this ROM; a change has no effect
+D6HE100B,0x29CFD,After-Start Timing Retard Minimum Speed (not used),Ignition Timing - Compensation,not used in this ROM; a change has no effect
+D6HE100B,0x29CF7,After-Start Timing Retard Start ECT Window (not used),Ignition Timing - Compensation,not used in this ROM; a change has no effect
+D6HE100B,0x29E59,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6HE100B,0x2C0A3,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6HE100B,0x2AE9A,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AE99,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AEAC,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AEAA,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AEA1,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AE9F,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AE9B,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AE9D,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE100B,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6HE100B,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6HE100B,0x2AE94,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AE96,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HE100B,0x2AE97,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HE100B,0x28394,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6HE000B,0x2C9A1,(P1230) FUEL PUMP CONTROL UNIT MALFUNCTION,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HE000B,0x283BB,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HE000B,0x283CD,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HE000B,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6HE000B,0x28E32,Rear O2 Slow Learning Minimum Airflow (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6HE000B,0x28E34,Rear O2 Slow Learning Minimum ECT (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6HE000B,0x2B13A,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6HE000B,0x29C27,Base Timing Axis Filtered RPM: Longest Time,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6HE000B,0x29C29,Base Timing Axis RPM Limit,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6HE000B,0x29CFB,After-Start Timing Retard Maximum Time (not used),Ignition Timing - Compensation,not used in this ROM; a change has no effect
+D6HE000B,0x29CFD,After-Start Timing Retard Minimum Speed (not used),Ignition Timing - Compensation,not used in this ROM; a change has no effect
+D6HE000B,0x29CF7,After-Start Timing Retard Start ECT Window (not used),Ignition Timing - Compensation,not used in this ROM; a change has no effect
+D6HE000B,0x29E59,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6HE000B,0x2C0A3,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6HE000B,0x2AE9A,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AE99,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AEAC,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AEAA,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AEA1,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AE9F,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AE9B,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AE9D,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HE000B,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6HE000B,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6HE000B,0x2AE94,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AE96,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HE000B,0x2AE97,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HE000B,0x28394,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6HB200A,0x2CB2D,(P0128) THERMOSTAT MALFUNCTION,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C875,(P0181) FUEL TEMP SENSOR A RANGE/PERF,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C86D,(P0182) FUEL TEMP SENSOR A LOW INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C871,(P0183) FUEL TEMP SENSOR A HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2CA11,(P0442) EVAP LEAK DETECTED (SMALL),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C971,(P0447) EVAP VENT CONTROL CIRCUIT OPEN,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C975,(P0448) EVAP VENT CONTROL CIRCUIT SHORTED,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C845,(P0451) EVAP PRESSURE SENSOR RANGE/PERF,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C839,(P0452) EVAP PRESSURE SENSOR LOW INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C83D,(P0453) EVAP PRESSURE SENSOR HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2CA19,(P0456) EVAP LEAK DETECTED (VERY SMALL),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2CA4D,(P0457) EVAP LEAK DETECTED (FUEL CAP),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C7F9,(P0464) FUEL LEVEL SENSOR INTERMITTENT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C945,(P1400) FUEL TANK PRESSURE SOL. LOW,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C949,(P1420) FUEL TANK PRESSURE SOL. HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x2C961,(P1443) VENT CONTROL SOLENOID FUNCTION PROBLEM,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6HB200A,0x29002,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,not used in this ROM; a change has no effect
+D6HB200A,0x283BB,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HB200A,0x283CD,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HB200A,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6HB200A,0x28E32,Rear O2 Slow Learning Minimum Airflow (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6HB200A,0x28E34,Rear O2 Slow Learning Minimum ECT (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6HB200A,0x29E98,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6HB200A,0x2B342,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6HB200A,0x2A8AC,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6HB200A,0x2B3BF,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6HB200A,0x2B1E0,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6HB200A,0x2C0A3,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6HB200A,0x294C9,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6HB200A,0x2A8AA,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6HB200A,0x2AEB8,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEB7,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AECA,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEC8,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEBF,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEBD,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEB9,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEBB,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HB200A,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6HB200A,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6HB200A,0x2AEB2,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEB4,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HB200A,0x2AEB5,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HB200A,0x28394,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6JL000C,0x28EAA,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,no use found in the program code that we read
+D6JL000C,0x283B3,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JL000C,0x283C5,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JL000C,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6JL000C,0x2A1D3,Low Voltage Idle Raise Battery Limits,Idle Control,"member 2 is proven, member 1 is not settled"
+D6JL000C,0x29D10,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6JL000C,0x2B1A2,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2A724,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2B1AB,EVAP Phase 00 Pressure Threshold (P0442),Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2B210,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2B1ED,EVAP Phase 00 Pressure Threshold (Test Mode),Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2B1F3,EVAP Result Fault Limit (Test Mode),Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2B042,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,no use found in the program code that we read
+D6JL000C,0x2BEEF,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6JL000C,0x29341,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,no use found in the program code that we read
+D6JL000C,0x2A722,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,no use found in the program code that we read
+D6JL000C,0x2AD1A,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD19,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD2C,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD2A,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD21,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD1F,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD1B,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD1D,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JL000C,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6JL000C,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6JL000C,0x2AD14,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD16,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JL000C,0x2AD17,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JL000C,0x2838C,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6JN000A,0x28E88,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,not used in this ROM; a change has no effect
+D6JN000A,0x283B3,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JN000A,0x283C5,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6JN000A,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6JN000A,0x29D08,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6JN000A,0x2B2FC,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6JN000A,0x2A81E,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6JN000A,0x2B305,EVAP Phase 00 Pressure Threshold (P0442),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6JN000A,0x2B36A,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6JN000A,0x2B347,EVAP Phase 00 Pressure Threshold (Test Mode),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6JN000A,0x2B34D,EVAP Result Fault Limit (Test Mode),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6JN000A,0x2B19C,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6JN000A,0x2C00A,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6JN000A,0x2931F,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6JN000A,0x2A81C,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6JN000A,0x2AE74,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE73,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE86,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE84,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE7B,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE79,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE75,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE77,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6JN000A,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6JN000A,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6JN000A,0x2AE6E,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE70,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JN000A,0x2AE71,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6JN000A,0x2838C,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6QB001A,0x2CAAD,(P0128) THERMOSTAT MALFUNCTION,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C7F5,(P0181) FUEL TEMP SENSOR A RANGE/PERF,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C7ED,(P0182) FUEL TEMP SENSOR A LOW INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C7F1,(P0183) FUEL TEMP SENSOR A HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C991,(P0442) EVAP LEAK DETECTED (SMALL),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C8F1,(P0447) EVAP VENT CONTROL CIRCUIT OPEN,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C8F5,(P0448) EVAP VENT CONTROL CIRCUIT SHORTED,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C7C5,(P0451) EVAP PRESSURE SENSOR RANGE/PERF,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C7B9,(P0452) EVAP PRESSURE SENSOR LOW INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C7BD,(P0453) EVAP PRESSURE SENSOR HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C999,(P0456) EVAP LEAK DETECTED (VERY SMALL),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C9CD,(P0457) EVAP LEAK DETECTED (FUEL CAP),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C779,(P0464) FUEL LEVEL SENSOR INTERMITTENT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C8C5,(P1400) FUEL TANK PRESSURE SOL. LOW,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C8C9,(P1420) FUEL TANK PRESSURE SOL. HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x2C8E1,(P1443) VENT CONTROL SOLENOID FUNCTION PROBLEM,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QB001A,0x28F27,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,not used in this ROM; a change has no effect
+D6QB001A,0x283BB,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QB001A,0x283CD,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QB001A,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6QB001A,0x28D41,Rear O2 Slow Learning Minimum Airflow (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6QB001A,0x28D43,Rear O2 Slow Learning Minimum ECT (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6QB001A,0x29AE3,Base Timing Axis Filtered RPM: Longest Time,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6QB001A,0x29AE5,Base Timing Axis RPM Limit,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6QB001A,0x29CF5,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6QB001A,0x2B0D5,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6QB001A,0x2A694,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6QB001A,0x2B14E,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6QB001A,0x2AF5F,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6QB001A,0x2BFBB,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6QB001A,0x293E0,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6QB001A,0x2A692,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6QB001A,0x2ACA4,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACA3,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACB6,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACB4,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACAB,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACA9,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACA5,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACA7,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QB001A,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6QB001A,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6QB001A,0x2AC9E,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACA0,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QB001A,0x2ACA1,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QB001A,0x28398,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6QF000A,0x2CAAD,(P0128) THERMOSTAT MALFUNCTION,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C7F5,(P0181) FUEL TEMP SENSOR A RANGE/PERF,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C7ED,(P0182) FUEL TEMP SENSOR A LOW INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C7F1,(P0183) FUEL TEMP SENSOR A HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C991,(P0442) EVAP LEAK DETECTED (SMALL),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C8F1,(P0447) EVAP VENT CONTROL CIRCUIT OPEN,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C8F5,(P0448) EVAP VENT CONTROL CIRCUIT SHORTED,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C7C5,(P0451) EVAP PRESSURE SENSOR RANGE/PERF,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C7B9,(P0452) EVAP PRESSURE SENSOR LOW INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C7BD,(P0453) EVAP PRESSURE SENSOR HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C999,(P0456) EVAP LEAK DETECTED (VERY SMALL),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C9CD,(P0457) EVAP LEAK DETECTED (FUEL CAP),Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C779,(P0464) FUEL LEVEL SENSOR INTERMITTENT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C8C5,(P1400) FUEL TANK PRESSURE SOL. LOW,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C8C9,(P1420) FUEL TANK PRESSURE SOL. HIGH INPUT,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x2C8E1,(P1443) VENT CONTROL SOLENOID FUNCTION PROBLEM,Diagnostic Trouble Codes,not used in this ROM; a change has no effect
+D6QF000A,0x28F27,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,not used in this ROM; a change has no effect
+D6QF000A,0x283BB,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QF000A,0x283CD,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QF000A,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6QF000A,0x28D41,Rear O2 Slow Learning Minimum Airflow (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6QF000A,0x28D43,Rear O2 Slow Learning Minimum ECT (not used),Fueling - Closed Loop,not used in this ROM; a change has no effect
+D6QF000A,0x29AE3,Base Timing Axis Filtered RPM: Longest Time,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6QF000A,0x29AE5,Base Timing Axis RPM Limit,Ignition Timing - Advance,not used in this ROM; a change has no effect
+D6QF000A,0x29CF5,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6QF000A,0x2B0D5,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6QF000A,0x2A694,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6QF000A,0x2B14E,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,not used in this ROM; a change has no effect
+D6QF000A,0x2AF5F,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,not used in this ROM; no other value has an effect
+D6QF000A,0x2BFBB,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6QF000A,0x293E0,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6QF000A,0x2A692,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,not used in this ROM; a change has no effect
+D6QF000A,0x2ACA4,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACA3,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACB6,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACB4,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACAB,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACA9,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACA5,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACA7,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QF000A,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6QF000A,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6QF000A,0x2AC9E,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACA0,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QF000A,0x2ACA1,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QF000A,0x28398,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6QD001C,0x28EC7,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,no use found in the program code that we read
+D6QD001C,0x2837D,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QD001C,0x2838F,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QD001C,0x282D9,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6QD001C,0x2A0A8,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6QD001C,0x29C4B,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6QD001C,0x2AFDC,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,no use found in the program code that we read
+D6QD001C,0x2A5AE,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,no use found in the program code that we read
+D6QD001C,0x2B057,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,no use found in the program code that we read
+D6QD001C,0x2AE55,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,no use found in the program code that we read
+D6QD001C,0x2BEAD,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6QD001C,0x2935F,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,no use found in the program code that we read
+D6QD001C,0x2A5AC,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,no use found in the program code that we read
+D6QD001C,0x2AB9E,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2AB9D,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2ABB0,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2ABAE,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2ABA5,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2ABA3,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2AB9F,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x2ABA1,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QD001C,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6QD001C,0x2AB98,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QD001C,0x2AB9A,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QD001C,0x2AB9B,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6QD001C,0x2BEA2,Induced Misfire Test Start-up Value (Not Used) A,Miscellaneous - Thresholds,no use found in the program code that we read
+D6QD001C,0x2BEA3,Induced Misfire Test Start-up Value (Not Used) B,Miscellaneous - Thresholds,no use found in the program code that we read
+D6QD001C,0x2BEAB,Induced Misfire Test Start-up Value (Not Used) C,Miscellaneous - Thresholds,no use found in the program code that we read
+D6QK000B,0x28352,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QK000B,0x28364,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QK000B,0x282B5,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6QK000B,0x29EF1,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6QK000B,0x29EF6,Low Voltage Idle Raise Battery Limits,Idle Control,not used in this ROM; a change has no effect
+D6QK000B,0x29ACC,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6QK000B,0x2BB2C,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6QK000B,0x2A9A9,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QK000B,0x2A9A8,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QK000B,0x2821F,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6QK000B,0x2BB21,Induced Misfire Test Start-up Value (Not Used) A,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6QK000B,0x2BB22,Induced Misfire Test Start-up Value (Not Used) B,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6QK000B,0x2BB2A,Induced Misfire Test Start-up Value (Not Used) C,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6QK000B,0x28330,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6QH000B,0x28352,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QH000B,0x28364,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6QH000B,0x282B5,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6QH000B,0x29EED,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6QH000B,0x29EF2,Low Voltage Idle Raise Battery Limits,Idle Control,not used in this ROM; a change has no effect
+D6QH000B,0x29AC8,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6QH000B,0x2BB28,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6QH000B,0x2A9A5,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QH000B,0x2A9A4,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6QH000B,0x2821F,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6QH000B,0x2BB1D,Induced Misfire Test Start-up Value (Not Used) A,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6QH000B,0x2BB1E,Induced Misfire Test Start-up Value (Not Used) B,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6QH000B,0x2BB26,Induced Misfire Test Start-up Value (Not Used) C,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6QH000B,0x28330,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6PC000B,0x28350,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6PC000B,0x28362,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6PC000B,0x282B3,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6PC000B,0x29E29,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6PC000B,0x29E2E,Low Voltage Idle Raise Battery Limits,Idle Control,not used in this ROM; a change has no effect
+D6PC000B,0x29A29,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6PC000B,0x2BA3A,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6PC000B,0x2A8AE,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6PC000B,0x2A8AD,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6PC000B,0x2821F,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6PC000B,0x2BA2F,Induced Misfire Test Start-up Value (Not Used) A,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6PC000B,0x2BA30,Induced Misfire Test Start-up Value (Not Used) B,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6PC000B,0x2BA38,Induced Misfire Test Start-up Value (Not Used) C,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6PC000B,0x2832E,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6PB020B,0x28350,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6PB020B,0x28362,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6PB020B,0x282B3,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6PB020B,0x29E2B,Low Voltage Idle Raise Battery Limit While Ramp Is Full B,Idle Control,not used in this ROM; a change has no effect
+D6PB020B,0x29E2A,Low Voltage Idle Raise Battery Limit While Ramp Is Full A,Idle Control,not used in this ROM; a change has no effect
+D6PB020B,0x29E25,Idle Target Raise Event Count,Idle Control,not used in this ROM; a change has no effect
+D6PB020B,0x29A25,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6PB020B,0x2BA36,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6PB020B,0x2A8AA,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6PB020B,0x2A8A9,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6PB020B,0x2821F,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6PB020B,0x2BA2B,Induced Misfire Test Start-up Value (Not Used) A,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6PB020B,0x2BA2C,Induced Misfire Test Start-up Value (Not Used) B,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6PB020B,0x2BA34,Induced Misfire Test Start-up Value (Not Used) C,Miscellaneous - Thresholds,not used in this ROM; a change has no effect
+D6PB020B,0x2832E,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
+D6HC000C,0x28EA6,Tank Pressure Limits for A/F Learning (OK Below / Not Above),Fueling - A/F Learning,no use found in the program code that we read
+D6HC000C,0x283B3,Front A/F Sensor Interface Command (Sensor Resistance),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HC000C,0x283C5,Front A/F Sensor Interface Command Before Resistance Is Valid (Time),Fueling - Closed Loop,needs a measurement (a/f sensor chip)
+D6HC000C,0x282E0,Front Oxygen Sensor Scaling,Fueling - Closed Loop,needs a measurement (a/f sensor signal)
+D6HC000C,0x2AFB6,Idle Target Raise Event Count,Idle Control,no use found in the program code that we read
+D6HC000C,0x2A1CF,Low Voltage Idle Raise Battery Limits,Idle Control,"member 2 is proven, member 1 is not settled"
+D6HC000C,0x29D0C,Knock Signal Linearisation,Ignition Timing - Knock Control,needs a measurement (knock signal)
+D6HC000C,0x2B19E,EVAP Leak Test Minimum Fuel Temperature (P0442),Diagnostics - EVAP System,no use found in the program code that we read
+D6HC000C,0x2A720,EVAP Leak Test Minimum Tank Pressure,Diagnostics - EVAP System,no use found in the program code that we read
+D6HC000C,0x2B20C,EVAP Phase 00 Pressure Threshold (P0456),Diagnostics - EVAP System,no use found in the program code that we read
+D6HC000C,0x2B03E,Fuel System Monitor Maximum Tank Pressure,Diagnostics - EVAP System,no use found in the program code that we read
+D6HC000C,0x2BEED,Unknown Start Value,Diagnostics - Other,it depends on a part of the program that we do not describe
+D6HC000C,0x2933D,Purge Fuel Correction Gain During EVAP Test,Miscellaneous - Evaporative Purge,no use found in the program code that we read
+D6HC000C,0x2A71E,Purge Low Tank Pressure Flag Limit,Miscellaneous - Evaporative Purge,no use found in the program code that we read
+D6HC000C,0x2AD16,"VDC Torque Reduction: Correction Gain, Negative Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD15,"VDC Torque Reduction: Correction Gain, Positive Error",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD28,VDC Torque Reduction: Minimum Allowed Torque,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD26,VDC Torque Reduction: Minimum Torque Used for the Rates,Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD1D,"VDC Torque Reduction: Torque Offset, Lower, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD1B,"VDC Torque Reduction: Torque Offset, Lower, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD17,"VDC Torque Reduction: Torque Offset, Raise, Fast",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD19,"VDC Torque Reduction: Torque Offset, Raise, Slow",Miscellaneous - Limits,needs a measurement (torque number for the stability control)
+D6HC000C,0x28316,Front Oxygen Sensor 2 Scaling,Miscellaneous - Sensor Scalings,needs a measurement (a/f sensor signal)
+D6HC000C,0x28242,Fuel Level Sensor Linearisation,Miscellaneous - Sensor Scalings,needs a measurement (fuel level)
+D6HC000C,0x2AD10,Torque Estimate Gain,Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD12,"Torque Estimate Gain, Pulse Width",Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HC000C,0x2AD13,Torque Estimate Offset (8192 = None),Miscellaneous - Sensor Scalings,needs a measurement (torque number for the stability control)
+D6HC000C,0x2838C,Vehicle Speed Pulse Timer Time,Miscellaneous - Thresholds,needs a measurement (speed input)
